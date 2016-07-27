@@ -1,0 +1,1 @@
+* Add log page for when plugins have been activated/deactivated/installed/upgraded
